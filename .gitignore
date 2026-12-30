@@ -1,0 +1,24 @@
+# Quartus and Questa working files
+db/
+incremental_db/
+greybox_tmp/
+work/
+*.wlf
+*.qws
+*.jditmp
+*.done
+*.bak
+transcript
+.cache/
+__pycache__/
+*.pyc
+.venv/
+.env*
+Thumbs.db
+
+# Keep the tested SRAM image and concise build reports.
+quartus_prj/simulation/
+quartus_prj/output_files/*
+!quartus_prj/output_files/sobel.sof
+!quartus_prj/output_files/sobel.fit.summary
+!quartus_prj/output_files/sobel.sta.summary

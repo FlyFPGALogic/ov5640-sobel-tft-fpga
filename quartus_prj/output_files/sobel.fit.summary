@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Dec 30 20:30:30 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : sobel
+Top-level Entity Name : ov5640_tft_480x272
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 2,335 / 10,320 ( 23 % )
+    Total combinational functions : 2,180 / 10,320 ( 21 % )
+    Dedicated logic registers : 867 / 10,320 ( 8 % )
+Total registers : 867
+Total pins : 81 / 180 ( 45 % )
+Total virtual pins : 0
+Total memory bits : 55,856 / 423,936 ( 13 % )
+Embedded Multiplier 9-bit elements : 0 / 46 ( 0 % )
+Total PLLs : 1 / 2 ( 50 % )
